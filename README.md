@@ -13,7 +13,7 @@ Link: https://annabratseva.github.io/EnigmaTeam-Site/
 
 <p align="center">
   <img
-    src="[![FINIK-igraj-zarabatyvaj-kopi.png](https://i.postimg.cc/dQgPchxP/FINIK-igraj-zarabatyvaj-kopi.png)](https://postimg.cc/yWhrF8Kv)"
+    src="https://i.postimg.cc/dQgPchxP/FINIK-igraj-zarabatyvaj-kopi.png"
     alt="FINIK Project Poster"
     style="width: 100%; height: auto; object-fit: contain;"
   >
