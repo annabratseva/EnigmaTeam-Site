@@ -10,3 +10,7 @@ Developed for the Uzum Bank case challenge at the 2026 Inter-University Hackatho
 
 ## Demo
 Link: https://annabratseva.github.io/EnigmaTeam-Site/
+
+<p align="center">
+  <img src="assets/finik-poster.png" width="100%" alt="FINIK Project Poster">
+</p>
