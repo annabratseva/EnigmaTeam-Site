@@ -12,5 +12,5 @@ Developed for the Uzum Bank case challenge at the 2026 Inter-University Hackatho
 Link: https://annabratseva.github.io/EnigmaTeam-Site/
 
 <p align="center">
-  <img src="assets/finik-poster.png" width="100%" alt="FINIK Project Poster">
+  <img src="[assets/finik-poster.png](https://i.postimg.cc/dQgPchxP/FINIK-igraj-zarabatyvaj-kopi.png)" width="100%" alt="FINIK Project Poster">
 </p>
